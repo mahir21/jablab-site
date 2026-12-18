@@ -1,0 +1,5 @@
+body{margin:0;background:#F6F5F3;color:#17171C;font:16px/1.6 ui-rounded,"SF Pro Rounded",Nunito,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 22px 64px}
+h1{font-size:32px;line-height:1.15;margin:0 0 6px}h2{font-size:20px;margin:32px 0 8px}
+.d{color:#6B6B75;margin:0 0 24px}a{color:#C2410C}ul{padding-left:22px}li{margin:4px 0}
+nav{display:flex;gap:18px;font-weight:700;margin-bottom:28px}
